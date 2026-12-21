@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaizen Labs CoS Operating Charter: 2-Minute Walkthrough</title>
+<style>
+  :root{--bg:#0f1420;--card:#171f30;--ink:#f3f5fa;--muted:#9aa5bd;--accent:#7cc4a4;--gold:#e8b65b;--line:#2a3550;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  body{display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+  .stage{position:relative;width:min(960px,96vw);height:min(540px,56vw);background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+  .scene{position:absolute;inset:0;padding:48px 56px;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+  .scene.active{opacity:1;transform:none;pointer-events:auto}
+  .kicker{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  h1{font-size:40px;line-height:1.15;font-weight:700;margin-bottom:14px}
+  h2{font-size:30px;line-height:1.2;font-weight:700;margin-bottom:16px}
+  p{font-size:19px;line-height:1.5;color:#dde3ef;margin-bottom:10px}
+  .muted{color:var(--muted);font-size:15px}
+  ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+  li{font-size:18px;line-height:1.4;padding-left:22px;position:relative;color:#dde3ef}
+  li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;border:1px solid}
+  .t-proposal{color:var(--gold);border-color:var(--gold)}
+  .t-illustrative{color:#9ec5ff;border-color:#9ec5ff}
+  .t-assumption{color:#f2a07b;border-color:#f2a07b}
+  .t-verified{color:var(--accent);border-color:var(--accent)}
+  .t-unknown{color:var(--muted);border-color:var(--muted)}
+  table{width:100%;border-collapse:collapse;font-size:16px;margin-top:6px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  td{color:#dde3ef}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+  .stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .stat b{display:block;font-size:30px;color:var(--accent);margin-bottom:4px}
+  .stat span{font-size:14px;color:var(--muted);line-height:1.35}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .controls{display:flex;align-items:center;gap:14px;margin-top:18px;width:min(960px,96vw)}
+  .bar{flex:1;height:6px;background:var(--line);border-radius:6px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:var(--accent)}
+  button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 16px;font-size:15px;cursor:pointer}
+  button:hover{border-color:var(--accent)}
+  .count{font-size:14px;color:var(--muted);min-width:64px;text-align:right}
+  @media (max-width:640px){h1{font-size:28px}h2{font-size:22px}p,li{font-size:16px}.stats{grid-template-columns:1fr}th,td{font-size:14px}.scene{padding:28px 26px}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+
+  <!-- 1 -->
+  <section class="scene active">
+    <div class="kicker">Kaizen Labs · Office of the Chief of Staff</div>
+    <h1>Consolidated Operating Charter &amp; Proof-of-Work Packet (v1)</h1>
+    <p>Prepared by Tsegereda Tefarie, candidate for Chief of Staff</p>
+    <p class="muted">Dated December 21, 2026 · Status: Proposal (pre-hire candidacy charter)</p>
+  </section>
+
+  <!-- 2 -->
+  <section class="scene">
+    <div class="kicker">The seat in one line</div>
+    <h2>The founders' right hand, making sure things actually happen after meetings end</h2>
+    <ul>
+      <li>Prep people before big calls</li>
+      <li>Publish written decisions within 24 hours so nobody is guessing</li>
+      <li>Stabilize orphan projects until a permanent owner takes them</li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section class="scene">
+    <div class="kicker">Core operating rule <span class="tag t-proposal">Proposal</span></div>
+    <h2>Act first on internal, reversible work. Draft external messages.</h2>
+    <p>Escalate financial, legal, personnel, or federal commitment decisions to the owning founder.</p>
+    <p class="muted">Batch inbox and Slack triage into two windows: 9:00 a.m. and 4:30 p.m. ET.</p>
+  </section>
+
+  <!-- 4 -->
+  <section class="scene">
+    <div class="kicker">Cadence &amp; rhythm <span class="tag t-proposal">Proposal</span></div>
+    <table>
+      <tr><th>Cadence</th><th>Core ritual or output</th></tr>
+      <tr><td>Daily</td><td>Two triage windows, pre-briefs, post-call owner and deadline capture, EOD decision log</td></tr>
+      <tr><td>Weekly</td><td>45-minute leadership sync: top 3 to 5 bets, blockers, decisions</td></tr>
+      <tr><td>Biweekly</td><td>Cross-clock blocker sync; grouped candidate and partner recaps</td></tr>
+      <tr><td>Monthly</td><td>Investor and partner update draft; orphan-project audit (handoff or kill)</td></tr>
+      <tr><td>Quarterly</td><td>Board packet, OKR reset, formal handoff ledger</td></tr>
+    </table>
+  </section>
+
+  <!-- 5 -->
+  <section class="scene">
+    <div class="kicker">Reconciled SLAs <span class="tag t-proposal">Proposal</span></div>
+    <div class="stats">
+      <div class="stat"><b>24 hrs</b><span>Every actionable decision reaches affected owners in writing</span></div>
+      <div class="stat"><b>2 hrs</b><span>Written weekly leadership recap after the sync closes</span></div>
+      <div class="stat"><b>48 hrs</b><span>Executive board and investor recap distributed</span></div>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section class="scene">
+    <div class="kicker">Decision governance <span class="tag t-proposal">Proposal</span></div>
+    <table>
+      <tr><th>Authority</th><th>Scope</th></tr>
+      <tr><td>CEO</td><td>Product scope, federal agency commitments, senior hiring</td></tr>
+      <tr><td>COO</td><td>Vendor selection, spend within approved limits, internal process</td></tr>
+      <tr><td>Founders (joint)</td><td>Pricing, partnerships above threshold, fundraising, compensation, personnel, legal</td></tr>
+      <tr><td>Chief of Staff</td><td>Scheduling, routine follow-ups, internal coordination, draft preparation</td></tr>
+    </table>
+  </section>
+
+  <!-- 7 -->
+  <section class="scene">
+    <div class="kicker">Inbox &amp; escalation <span class="tag t-proposal">Proposal</span></div>
+    <h2>Escalate immediately when</h2>
+    <ul>
+      <li>A federal or defense agency requests a commitment, meeting, or document</li>
+      <li>An investor asks about terms, valuation, or round timing</li>
+      <li>Compensation, personnel, or legal claims are raised</li>
+      <li>A deadline is within 48 hours with no owner response</li>
+    </ul>
+  </section>
+
+  <!-- 8 -->
+  <section class="scene">
+    <div class="kicker">Open-loop tracker &amp; decision log</div>
+    <h2>Nothing stays open without an owner and a date</h2>
+    <p>Status values: Open, In progress, Done, Blocked, Deferred or Killed. Orphan projects require a named interim owner and a sunset date.</p>
+    <p class="muted">Example rows are <span class="tag t-illustrative">Illustrative</span> and the pilot scope is an <span class="tag t-assumption">Assumption</span>.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="scene">
+    <div class="kicker">AI workflow &amp; guardrails <span class="tag t-proposal">Proposal</span></div>
+    <h2>Build order matters</h2>
+    <ul>
+      <li>1. Open-loop tracker and decision log</li>
+      <li>2. Non-AI cadences</li>
+      <li>3. Drafting agents</li>
+      <li>4. Internal automation only after multi-week accuracy validation</li>
+    </ul>
+    <p class="muted" style="margin-top:14px">Guardrails: strict data segregation, mandatory source citations, zero autonomous external actions, full audit logs.</p>
+  </section>
+
+  <!-- 10 -->
+  <section class="scene">
+    <div class="kicker">Board &amp; investor prep <span class="tag t-proposal">Proposal</span></div>
+    <table>
+      <tr><th>When</th><th>What happens</th></tr>
+      <tr><td>T-4 weeks</td><td>Confirm date, attendees, deck owner; issue 10-day input requests</td></tr>
+      <tr><td>T-2 weeks</td><td>Consolidate updates, flag delays, draft wins, misses, and asks</td></tr>
+      <tr><td>T-48 hours</td><td>Final pre-read and attendee-by-attendee Q&amp;A briefs</td></tr>
+      <tr><td>Post-meeting</td><td>Action items logged within 24 hours; recap within 48</td></tr>
+    </table>
+  </section>
+
+  <!-- 11 -->
+  <section class="scene">
+    <div class="kicker">90-day NYC + DC launch plan <span class="tag t-proposal">Proposal</span></div>
+    <table>
+      <tr><th>Stage</th><th>Focus</th></tr>
+      <tr><td>Days 1 to 30</td><td>Audit and fence: confirm space, map security and clearance rules, identify the federal pilot workflow</td></tr>
+      <tr><td>Days 31 to 60</td><td>Proxy and hygiene: equip briefing rooms, complete checks, execute first agency visits</td></tr>
+      <tr><td>Days 61 to 90</td><td>Handoff and reset: review utilization, lock the board deck and handoff ledger</td></tr>
+    </table>
+    <p class="muted" style="margin-top:12px">Day 90 targets <span class="tag t-illustrative">Illustrative</span>: one pilot in active procurement, two end-to-end agency visits, zero unlogged founder decisions past EOD for two weeks.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="scene">
+    <div class="kicker">Track record <span class="tag t-verified">Verified / candidate attestation</span></div>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>major national events run at the Air Force District of Washington with zero leadership disruption</span></div>
+      <div class="stat"><b>200+</b><span>weekly engagements supported by briefing systems I designed</span></div>
+      <div class="stat"><b>75→85%</b><span>on-time completion after building dashboards that track 450+ taskers and 120 memos</span></div>
+    </div>
+    <p style="margin-top:16px">Built and shipped Execute AI solo; top 5 of about 60 at Builder Nights Arlington.</p>
+  </section>
+
+  <!-- 13 -->
+  <section class="scene">
+    <div class="kicker">How to read this packet</div>
+    <h2>Every claim carries its status</h2>
+    <div class="legend">
+      <span class="tag t-verified">Verified Public Source</span>
+      <span class="tag t-proposal">Proposal</span>
+      <span class="tag t-assumption">Assumption</span>
+      <span class="tag t-illustrative">Illustrative</span>
+      <span class="tag t-unknown">Unknown</span>
+    </div>
+    <p style="margin-top:18px">Operating model is pending founder sign-off. Items marked Unknown are not yet confirmed internally.</p>
+  </section>
+
+</div>
+
+<div class="controls">
+  <button id="prev" aria-label="Previous scene">&larr; Back</button>
+  <div class="bar"><i id="fill"></i></div>
+  <span class="count" id="count"></span>
+  <button id="pause" aria-label="Pause or play">Pause</button>
+  <button id="next" aria-label="Next scene">Next &rarr;</button>
+</div>
+
+<script>
+  const scenes = Array.from(document.querySelectorAll('.scene'));
+  const DURATION = 10000; // ~10 s per scene, 13 scenes ≈ 2 min
+  let idx = 0, playing = true, elapsed = 0, last = performance.now();
+  const fill = document.getElementById('fill');
+  const count = document.getElementById('count');
+  const pauseBtn = document.getElementById('pause');
+
+  function show(i){
+    idx = (i + scenes.length) % scenes.length;
+    scenes.forEach((s, k) => s.classList.toggle('active', k === idx));
+    elapsed = 0;
+    count.textContent = (idx + 1) + ' / ' + scenes.length;
+  }
+  function tick(now){
+    const dt = now - last; last = now;
+    if (playing){
+      elapsed += dt;
+      fill.style.width = Math.min(100, (elapsed / DURATION) * 100) + '%';
+      if (elapsed >= DURATION){ show(idx + 1); fill.style.width = '0%'; }
+    }
+    requestAnimationFrame(tick);
+  }
+  document.getElementById('next').onclick = () => { show(idx + 1); fill.style.width = '0%'; };
+  document.getElementById('prev').onclick = () => { show(idx - 1); fill.style.width = '0%'; };
+  pauseBtn.onclick = () => { playing = !playing; pauseBtn.textContent = playing ? 'Pause' : 'Play'; last = performance.now(); };
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') document.getElementById('next').click();
+    if (e.key === 'ArrowLeft') document.getElementById('prev').click();
+    if (e.key === ' ') { e.preventDefault(); pauseBtn.click(); }
+  });
+  show(0);
+  requestAnimationFrame(tick);
+</script>
+</body>
+</html>
