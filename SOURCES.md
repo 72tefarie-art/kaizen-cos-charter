@@ -34,7 +34,10 @@ Only part of the posting loaded in the last check (cached copy, December 17, 202
 | Claim | Source | Status |
 |---|---|---|
 | Title: Chief of Staff | Job posting | Verified from posting |
-| Location: New York, NY, in office, with frequent multi-day DC travel and occasional San Francisco travel | Job posting | Verified from posting; your CV and cover letter say DC-based with NYC travel, so align the location line |
+| Location: New York, NY (in office), with frequent multi-day DC travel and occasional San Francisco travel. Work type: Hybrid | Job posting | Verified from posting; your CV and cover letter say DC-based with NYC travel, so align the location line |
+| Compensation: $160K to $220K, offers equity | Job posting | Verified from posting |
+| Revenue grew 35x this year; serving over 100 million Americans next year across dozens of federal agencies | Job posting | Unverified forward-looking claim from Kaizen; cite it as their statement, not a fact |
+| Kaizen's first Chief of Staff held the seat for two years and now runs Business Operations & Corporate Affairs | Job posting | Verified from posting |
 | Founded 2022; offices in New York City and DC | Job posting | Verified from posting |
 | Builds modern software for federal agencies ("powers America's application layer") | Job posting | Verified from posting |
 | $35 million raised from NEA, a16z, Accel, 776 and Carpenter Capital | Job posting | Verified from posting; confirm current figure with a press release |
