@@ -208,6 +208,7 @@
   <button id="narrate" aria-label="Turn narration on or off">Narrate: Off</button>
   <button id="next" aria-label="Next scene">Next &rarr;</button>
 </div>
+<p class="muted" style="margin-top:12px;font-size:14px;width:min(960px,96vw)">Runtime: 14 scenes at 10 seconds each, about 2 min 20 s. With narration on, each scene runs as long as its narration.</p>
 
 <script>
   const scenes = Array.from(document.querySelectorAll('.scene'));
@@ -221,7 +222,7 @@
     idx = (i + scenes.length) % scenes.length;
     scenes.forEach((s, k) => s.classList.toggle('active', k === idx));
     elapsed = 0;
-    count.textContent = (idx + 1) + ' / ' + scenes.length;
+    count.textContent = (idx + 1) + ' / ' + scenes.length + ' · ' + (narrating ? 'narrated' : '10 s per scene');
   }
   function tick(now){
     const dt = now - last; last = now;
