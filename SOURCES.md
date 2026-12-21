@@ -26,3 +26,15 @@ Status key: **Your document** = taken from your own charter, cover letter or res
 | Execute AI, built and shipped solo; top 5 of about 60 at Builder Nights Arlington | Charter, page | Your document; not in the resume or cover letter |
 | Worth It AI: pre-seed/seed raise, 23-feature MVP in 7 days | Resume, cover letter | Your document |
 | "5+ years" directing initiatives | Resume | Check before sending: Air Force role is Feb 2024 to Feb 2025 |
+
+## Job posting (jobs.ashbyhq.com/kaizenlabs/9d51beb2-299b-4c66-b919-e9d66fc6ab4a)
+
+Only part of the posting loaded in the last check (cached copy, December 17, 2026). Responsibilities, requirements, compensation and application instructions were not on the page and are still missing from this repo.
+
+| Claim | Source | Status |
+|---|---|---|
+| Title: Chief of Staff | Job posting | Verified from posting |
+| Location: New York, NY, in office, with frequent multi-day DC travel and occasional San Francisco travel | Job posting | Verified from posting; your CV and cover letter say DC-based with NYC travel, so align the location line |
+| Founded 2022; offices in New York City and DC | Job posting | Verified from posting |
+| Builds modern software for federal agencies ("powers America's application layer") | Job posting | Verified from posting |
+| $35 million raised from NEA, a16z, Accel, 776 and Carpenter Capital | Job posting | Verified from posting; confirm current figure with a press release |

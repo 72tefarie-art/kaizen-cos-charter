@@ -1,6 +1,6 @@
 # Role fit: Chief of Staff, Kaizen Labs
 
-Built from the job description as quoted in the cover letter. Add the rest of the posting when you have it.
+Built from the job description quoted in the cover letter. The Ashby posting did not load its responsibilities or requirements in the last check, so paste the full list from the posting into this file to check each line against it.
 
 | What Kaizen is asking for | Evidence from your work | Where it's shown |
 |---|---|---|
