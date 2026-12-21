@@ -228,7 +228,7 @@
     if (playing){
       elapsed += dt;
       fill.style.width = Math.min(100, (elapsed / DURATION) * 100) + '%';
-      if (elapsed >= DURATION){ show(idx + 1); fill.style.width = '0%'; }
+      if (elapsed >= DURATION && !narrating){ show(idx + 1); fill.style.width = '0%'; }
     }
     requestAnimationFrame(tick);
   }
@@ -243,13 +243,24 @@
   // Built-in browser voice (not a clone of anyone). Off by default.
   const narrateBtn = document.getElementById('narrate');
   let narrating = false;
+  let speakToken = 0;
   function speakScene(i){
     if (!narrating || !('speechSynthesis' in window)) return;
+    const token = ++speakToken;
     window.speechSynthesis.cancel();
     const text = scenes[i].dataset.say || scenes[i].innerText.replace(/\s+/g,' ').trim();
     const u = new SpeechSynthesisUtterance(text);
     u.rate = 0.92;
     u.pitch = 1.0;
+    const advance = () => {
+      if (token !== speakToken || !narrating || !playing) return;
+      show(idx + 1);
+      fill.style.width = '0%';
+    };
+    u.onend = () => setTimeout(advance, 1200);
+    u.onerror = () => setTimeout(advance, 1200);
+    // Safety net: move on if the browser never fires onend
+    setTimeout(advance, text.length * 110 + 4000);
     window.speechSynthesis.speak(u);
   }
   narrateBtn.onclick = () => {
