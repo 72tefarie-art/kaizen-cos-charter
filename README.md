@@ -23,3 +23,19 @@ Scenes are the `<section class="scene">` blocks, each shown for about 10 seconds
 - [Execute AI (solo-built product)](https://executeaitsege.replit.app)
 
 Every claim in the charter is marked as a proposal, assumption, illustrative example or unknown. The sources file lists what still needs a public link before it goes to founders.
+
+## Video slide timings (Kaizen-style MP4, 2 min 18.5 s)
+
+| Slide | Length |
+|---|---|
+| 1. Title | 10.0 s |
+| 2. Ground rules | 13.8 s |
+| 3. Operating cadence | 17.0 s |
+| 4. Pre-meeting brief | 12.8 s |
+| 5. Open-loop tracker | 10.8 s |
+| 6. New DC office | 12.5 s |
+| 7. Pricing and partnership memo | 14.2 s |
+| 8. Inbox and calendar triage | 15.1 s |
+| 9. AI workflow map | 14.8 s |
+| Tracker slide (added) | 12.0 s |
+| 10. Thank you | 5.5 s |
